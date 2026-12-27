@@ -1,2 +1,2 @@
-# ogrenci-not-analiz-otomasyonu
+# ogrencı-ders-notu-ve-basari-otomasyonu
 Programlama Temelleri Ekip Projesi
