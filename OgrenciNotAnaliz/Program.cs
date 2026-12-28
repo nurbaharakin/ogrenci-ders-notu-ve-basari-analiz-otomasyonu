@@ -1,4 +1,5 @@
 using System;
+
 namespace OgrenciNotOtomasyonu
 {
     class Program
@@ -30,6 +31,7 @@ namespace OgrenciNotOtomasyonu
 
                 switch (secim)
                 {
+                    
 
                     case "0":
                         calisiyor = false;
@@ -46,19 +48,15 @@ namespace OgrenciNotOtomasyonu
                     Console.WriteLine("\nDevam etmek icin bir tusa basin...");
                     Console.ReadKey();
                 }
-
-
             }
         }
+
         // vize %40, final %60 ortalama metodu
         static double OrtalamaBul(double vize, double final)
         {
             return (vize * 0.4) + (final * 0.6);
         }
 
+        
     }
-}
-
-
-
 }
