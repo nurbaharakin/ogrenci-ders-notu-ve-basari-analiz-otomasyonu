@@ -30,7 +30,52 @@ namespace OgrenciNotOtomasyonu
                 string secim = Console.ReadLine();
 
                 switch (secim)
-                {
+                   
+                    if (sayac >= 50)
+                    {
+                        Console.WriteLine("Sinif kontenjani doldu.");
+                        break;
+                    }
+
+                    Console.Write("Ogrenci No: ");
+                    string ogrNo = Console.ReadLine().Trim();
+
+                    Console.Write("Ad Soyad: ");
+                    string ad = Console.ReadLine().Trim();
+
+                    double vize = NotAl("Vize Notu (0-100): ");
+                    double final = NotAl("Final Notu (0-100): ");
+
+                    double ort = OrtalamaBul(vize, final);
+                    string harf = "";
+
+                    if (ort >= 90)
+                        harf = "AA";
+                    else if (ort >= 80)
+                        harf = "BA";
+                    else if (ort >= 70)
+                        harf = "BB";
+                    else if (ort >= 60)
+                        harf = "CB";
+                    else if (ort >= 50)
+                        harf = "CC";
+                    else
+                        harf = "FF";
+
+                    numaralar[sayac] = ogrNo;
+                    adSoyadlar[sayac] = ad;
+                    vizeler[sayac] = vize;
+                    finaller[sayac] = final;
+                    ortalamalar[sayac] = ort;
+                    harfNotlari[sayac] = harf;
+                    sayac++;
+
+                    Console.WriteLine("\nOgrenci kaydedildi.");
+                    Console.WriteLine("Ortalama: " + Math.Round(ort, 2));
+                    Console.WriteLine("Harf Notu: " + harf);
+                    Console.WriteLine("Durum: " + (ort >= 50 ? "Gecti" : "Kaldi"));
+                    break;
+                    {
                     
 
                     case "0":
@@ -56,6 +101,7 @@ namespace OgrenciNotOtomasyonu
         {
             return (vize * 0.4) + (final * 0.6);
         }
+
 
         
     }
