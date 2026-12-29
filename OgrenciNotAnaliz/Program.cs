@@ -179,7 +179,8 @@ namespace OgrenciNotOtomasyonu
             }
         }
 
-        
+        // vize %40, final %60 ortalama metodu
+        static double OrtalamaBul(double vize, double final)
         {
             return (vize * 0.4) + (final * 0.6);
         }
