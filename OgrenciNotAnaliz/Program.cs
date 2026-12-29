@@ -27,8 +27,7 @@ namespace OgrenciNotOtomasyonu
                 Console.WriteLine("0- Cikis");
                 Console.Write("Secim: ");
 
-                string secim = Console.ReadLine();
-
+                
                 switch (secim)
                 {
                     case "1":
