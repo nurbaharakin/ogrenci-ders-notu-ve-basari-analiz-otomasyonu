@@ -101,8 +101,24 @@ namespace OgrenciNotOtomasyonu
         {
             return (vize * 0.4) + (final * 0.6);
         }
+            // 0-100 arasi not alma metodu
+            static double NotAl(string yazi)
+            {
+                double notDegeri;
+                bool gecerli = false;
+                do
+                {
+                    Console.Write(yazi);
+                    if (double.TryParse(Console.ReadLine(), out notDegeri) && notDegeri >= 0 && notDegeri <= 100)
+                        gecerli = true;
+                    else
+                        Console.WriteLine("0 ile 100 arasi gecerli bir not girin.");
+                } while (!gecerli);
+
+                return notDegeri;
+            }
 
 
-        
-    }
+
+        }
 }
